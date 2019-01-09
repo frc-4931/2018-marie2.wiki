@@ -11,8 +11,11 @@ All of the team computers have Java, but may need to be updated to Java 11. Down
 > sudo dnf install java-11-openjdk.x86_64
 
 ## VSCode
-Download VSCode from [Microsoft](https://code.visualstudio.com). It will be a ".deb" file. Open a Terminal, change into the directory where you downloaded the file and run:
-> sudo apt install ./&lt;file&gt;.deb
+Installing VSCode requires some setup: this is all pulled straight from the Microsoft site.
+> sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+> sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'
+> dnf check-update
+> sudo dnf install code
 
 ## Gradle
 We will use the Gradle wrapper so you don't need to have the full version of Gradle.
@@ -42,4 +45,4 @@ Change into the directory where the clone was pulled down to your computer. Then
 * cd &lt;name of dir&gt; - change to a directory
 * ./&lt;command&gt; - run a command in the current directory
 * CTRL + SHIFT + C - copy a value
-* CTRL + SHIFT + V - paste a valueWelcome to the 2018-marie2 wiki!
+* CTRL + SHIFT + V - paste a value
