@@ -13,8 +13,11 @@ All of the team computers have Java, but may need to be updated to Java 11. Down
 ## VSCode
 Installing VSCode requires some setup: this is all pulled straight from the Microsoft site.
 > sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+
 > sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'
+
 > dnf check-update
+
 > sudo dnf install code
 
 ## Gradle
